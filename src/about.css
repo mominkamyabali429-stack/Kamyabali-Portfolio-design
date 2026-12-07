@@ -1,0 +1,464 @@
+/* ============================================================
+   DEDICATED ABOUT PAGE STYLES (Editorial Bone & Olive-Black)
+   ============================================================ */
+
+.about-page {
+  background-color: var(--bone);
+  color: var(--ink);
+  min-height: 100vh;
+}
+
+.about-section {
+  padding: 104px 0;
+  position: relative;
+}
+
+.about-section-dark {
+  background-color: var(--ink);
+  color: var(--bone);
+  padding: 104px 0;
+  position: relative;
+}
+
+/* 01. About Hero */
+.about-hero {
+  padding: 84px 0 96px;
+}
+
+.about-hero-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.85fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.about-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 22px;
+}
+
+.about-label::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--ink);
+}
+
+.about-h1 {
+  font-family: 'Unbounded', sans-serif;
+  font-size: clamp(2.5rem, 5.2vw, 4.35rem);
+  font-weight: 600;
+  line-height: 1.04;
+  letter-spacing: -0.04em;
+  margin: 0 0 26px;
+}
+
+.about-h1-muted {
+  color: var(--ink-muted);
+}
+
+.about-lead {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 1.06rem;
+  line-height: 1.72;
+  color: var(--ink-muted);
+  max-width: 600px;
+  margin: 0 0 34px;
+}
+
+.about-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+}
+
+.about-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 22px;
+  border: 1px solid var(--bone-border);
+  background: transparent;
+  color: var(--ink);
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+.about-btn-outline:hover {
+  background: var(--bone-light);
+  border-color: var(--ink);
+  transform: translateY(-2px);
+}
+
+.about-portrait-frame {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: #d5d4c2;
+  border: 1px solid var(--bone-border);
+  transform-style: preserve-3d;
+  will-change: transform, clip-path;
+}
+
+.about-portrait-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.about-portrait-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 14px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+/* 02. Design Philosophy (Expandable Editorial List) */
+.about-h2 {
+  font-family: 'Unbounded', sans-serif;
+  font-size: clamp(2rem, 3.8vw, 3.1rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+  margin: 0 0 42px;
+}
+
+.philosophy-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.philosophy-item {
+  border-top: 1px solid var(--dark-border);
+  padding: 28px 0;
+  cursor: pointer;
+  transition: padding-left 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.philosophy-item:last-child {
+  border-bottom: 1px solid var(--dark-border);
+}
+
+.philosophy-item:hover,
+.philosophy-item.active {
+  padding-left: 14px;
+}
+
+.philosophy-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.philosophy-title-wrap {
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+}
+
+.philosophy-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  color: var(--dark-muted);
+}
+
+.philosophy-title {
+  font-family: 'Unbounded', sans-serif;
+  font-size: clamp(1.25rem, 2.4vw, 1.85rem);
+  font-weight: 500;
+  margin: 0;
+}
+
+.philosophy-desc {
+  max-width: 640px;
+  padding-left: 42px;
+  color: var(--dark-muted);
+  font-size: 0.96rem;
+  line-height: 1.65;
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transition: max-height 0.4s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease, margin-top 0.35s ease;
+}
+
+.philosophy-item:hover .philosophy-desc,
+.philosophy-item.active .philosophy-desc {
+  max-height: 140px;
+  opacity: 1;
+  margin-top: 12px;
+}
+
+/* 03. Journey in Numbers */
+.numbers-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.number-cell {
+  border-top: 1px solid var(--bone-border);
+  padding-top: 24px;
+}
+
+.number-value {
+  font-family: 'Unbounded', sans-serif;
+  font-size: clamp(2.6rem, 4.5vw, 3.8rem);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  margin-bottom: 10px;
+}
+
+.number-label {
+  font-size: 0.92rem;
+  color: var(--ink-muted);
+}
+
+/* 04. Sticky Split-Screen Design Expertise */
+.expertise-split {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.expertise-nav {
+  display: flex;
+  flex-direction: column;
+}
+
+.expertise-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--dark-border);
+  padding: 18px 0;
+  color: var(--dark-muted);
+  text-align: left;
+  font-family: 'Unbounded', sans-serif;
+  font-size: clamp(1.05rem, 1.8vw, 1.35rem);
+  font-weight: 500;
+  transition: color 0.25s ease, padding-left 0.25s ease;
+}
+
+.expertise-btn:first-child {
+  border-top: 1px solid var(--dark-border);
+}
+
+.expertise-btn.active,
+.expertise-btn:hover {
+  color: var(--bone);
+  padding-left: 10px;
+}
+
+.expertise-sticky-visual {
+  position: sticky;
+  top: 108px;
+  perspective: 1100px;
+}
+
+.expertise-3d-card {
+  background: #1e211d;
+  border: 1px solid var(--dark-border);
+  padding: 18px;
+  transform: rotateY(-4deg) rotateX(2deg);
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.38);
+}
+
+.expertise-sticky-visual:hover .expertise-3d-card {
+  transform: rotateY(0deg) rotateX(0deg);
+}
+
+.expertise-3d-card img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  display: block;
+}
+
+.expertise-visual-caption {
+  padding: 18px 6px 6px;
+}
+
+/* 05. Vertical Experience Timeline */
+.timeline-wrap {
+  position: relative;
+  padding-left: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+}
+
+.timeline-track {
+  position: absolute;
+  left: 7px;
+  top: 8px;
+  bottom: 8px;
+  width: 1px;
+  background: var(--bone-border);
+}
+
+.timeline-progress {
+  width: 100%;
+  height: 100%;
+  background: var(--ink);
+  transform-origin: top;
+}
+
+.timeline-node {
+  position: relative;
+  border: 1px solid var(--bone-border);
+  background: var(--bone-light);
+  padding: 28px 32px;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -40px;
+  top: 32px;
+  width: 15px;
+  height: 15px;
+  border-radius: 999px;
+  background: var(--bone);
+  border: 2px solid var(--ink);
+}
+
+/* 06. Tools Marquee */
+.tools-marquee-wrap {
+  overflow: hidden;
+  border-top: 1px solid var(--dark-border);
+  border-bottom: 1px solid var(--dark-border);
+  padding: 26px 0;
+  mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+}
+
+.tools-marquee-track {
+  display: flex;
+  gap: 18px;
+  width: max-content;
+}
+
+.tool-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 22px;
+  border: 1px solid var(--dark-border);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--bone);
+  font-family: 'Unbounded', sans-serif;
+  font-size: 0.92rem;
+  white-space: nowrap;
+  transition: background-color 0.25s ease, transform 0.25s ease, border-color 0.25s ease;
+}
+
+.tool-pill:hover {
+  background: var(--bone);
+  color: var(--ink);
+  border-color: var(--bone);
+  transform: translateY(-3px);
+}
+
+/* 07. Education Grid */
+.edu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.edu-card {
+  border-top: 2px solid var(--ink);
+  background: var(--bone-light);
+  padding: 28px;
+}
+
+/* 08. Beyond Design Gallery */
+.beyond-gallery-wrap {
+  overflow: hidden;
+  margin-top: 40px;
+}
+
+.beyond-track {
+  display: flex;
+  gap: 16px;
+  width: max-content;
+}
+
+.beyond-card {
+  width: 360px;
+  height: 270px;
+  flex-shrink: 0;
+  overflow: hidden;
+  transition: width 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.beyond-card:hover {
+  width: 440px;
+}
+
+.beyond-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.beyond-card:hover img {
+  transform: scale(1.06);
+}
+
+/* 09. Contact CTA */
+.about-cta-box {
+  border: 1px solid var(--bone-border);
+  background: var(--bone-light);
+  padding: 56px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+}
+
+@media (max-width: 960px) {
+  .about-hero-grid,
+  .numbers-grid,
+  .expertise-split,
+  .edu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .expertise-sticky-visual {
+    position: static;
+  }
+
+  .expertise-3d-card {
+    transform: none;
+  }
+
+  .about-cta-box {
+    padding: 28px;
+  }
+}
