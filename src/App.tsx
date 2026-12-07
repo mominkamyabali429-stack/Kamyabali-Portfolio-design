@@ -642,8 +642,8 @@ export function App() {
         {/* 5B. BENTO HIGHLIGHTS GRID */}
         <BentoHighlights />
 
-        {/* 6. RESUME SNAPSHOT: EDUCATION & EXPERIENCE (Dark #161815) */}
-        <section id="resume" className="surface-ink resume-section">
+        {/* 6. RESUME SNAPSHOT: EDUCATION & EXPERIENCE (Light #e7e7db) */}
+        <section id="resume" className="surface-bone resume-section">
           <div className="container">
             <div className="kicker-row">
               <span className="kicker-dot">RESUME SNAPSHOT</span>
@@ -651,7 +651,7 @@ export function App() {
 
             <div className="section-header">
               <h2 style={{ fontSize: 'clamp(2rem, 3.6vw, 2.9rem)' }}>Education &amp; Experience.</h2>
-              <p style={{ color: 'var(--dark-muted)', maxWidth: 460, margin: 0 }}>
+              <p style={{ color: 'var(--ink-muted)', maxWidth: 460, margin: 0 }}>
                 A concise view of my academic foundation and hands-on product design experience across web, mobile,
                 design systems, and collaboration.
               </p>
@@ -663,7 +663,7 @@ export function App() {
                 return (
                   <motion.article
                     key={exp.id}
-                    className="exp-card"
+                    className="exp-card-light"
                     custom={i}
                     variants={fadeUp}
                     initial="hidden"
@@ -685,18 +685,18 @@ export function App() {
                     >
                       <div className="exp-header">
                         <div>
-                          <span className="font-mono" style={{ fontSize: '0.76rem', color: 'var(--dark-muted)' }}>
+                          <span className="font-mono" style={{ fontSize: '0.76rem', color: 'var(--ink-muted)' }}>
                             {exp.index} / {exp.period} · {exp.type}
                           </span>
                           <h3 style={{ fontSize: '1.3rem', marginTop: 6 }}>{exp.role}</h3>
-                          <div style={{ color: 'var(--dark-muted)', fontSize: '0.94rem', marginTop: 4 }}>
+                          <div style={{ color: 'var(--ink-muted)', fontSize: '0.94rem', marginTop: 4 }}>
                             {exp.company} — {exp.location}
                           </div>
                         </div>
                         <ChevronDown
                           size={20}
                           style={{
-                            color: 'var(--dark-muted)',
+                            color: 'var(--ink-muted)',
                             transform: isOpen ? 'rotate(180deg)' : 'rotate(0deg)',
                             transition: 'transform 0.25s ease',
                           }}
@@ -713,9 +713,9 @@ export function App() {
                           transition={{ duration: 0.28 }}
                           style={{ overflow: 'hidden' }}
                         >
-                          <div style={{ marginTop: 18, paddingTop: 18, borderTop: '1px solid var(--dark-border)' }}>
-                            <p style={{ margin: '0 0 12px', color: 'var(--dark-muted)' }}>{exp.summary}</p>
-                            <ul style={{ margin: '0 0 16px', paddingLeft: 20, color: 'var(--dark-muted)' }}>
+                          <div style={{ marginTop: 18, paddingTop: 18, borderTop: '1px solid var(--bone-border)' }}>
+                            <p style={{ margin: '0 0 12px', color: 'var(--ink-muted)' }}>{exp.summary}</p>
+                            <ul style={{ margin: '0 0 16px', paddingLeft: 20, color: 'var(--ink-muted)' }}>
                               {exp.highlights.map((item) => (
                                 <li key={item} style={{ marginBottom: 6 }}>
                                   {item}
@@ -724,7 +724,7 @@ export function App() {
                             </ul>
                             <div className="tag-row">
                               {exp.stack.map((tech) => (
-                                <span key={tech} className="tag-dark">
+                                <span key={tech} className="tag">
                                   {tech}
                                 </span>
                               ))}
@@ -747,14 +747,14 @@ export function App() {
               }}
             >
               {EDUCATION.map((edu) => (
-                <div key={edu.id} className="exp-card" style={{ display: 'flex', gap: 14, alignItems: 'flex-start' }}>
-                  <GraduationCap size={20} style={{ color: 'var(--bone)', flexShrink: 0, marginTop: 2 }} />
+                <div key={edu.id} className="exp-card-light" style={{ display: 'flex', gap: 14, alignItems: 'flex-start' }}>
+                  <GraduationCap size={20} style={{ color: 'var(--ink)', flexShrink: 0, marginTop: 2 }} />
                   <div>
-                    <span className="font-mono" style={{ fontSize: '0.74rem', color: 'var(--dark-muted)' }}>
+                    <span className="font-mono" style={{ fontSize: '0.74rem', color: 'var(--ink-muted)' }}>
                       EDUCATION · {edu.year}
                     </span>
                     <h3 style={{ fontSize: '1.12rem', marginTop: 4 }}>{edu.degree}</h3>
-                    <p style={{ margin: '4px 0 0', color: 'var(--dark-muted)', fontSize: '0.88rem' }}>
+                    <p style={{ margin: '4px 0 0', color: 'var(--ink-muted)', fontSize: '0.88rem' }}>
                       {edu.institution}
                     </p>
                   </div>
@@ -764,18 +764,18 @@ export function App() {
           </div>
         </section>
 
-        {/* 7. GET IN TOUCH (Light #e7e7db) */}
-        <section id="contact" className="surface-bone contact-section">
+        {/* 7. GET IN TOUCH (Dark #161815) */}
+        <section id="contact" className="surface-ink contact-section">
           <div className="container">
             <div className="kicker-row">
               <span className="kicker-dot">GET IN TOUCH</span>
             </div>
 
-            <div className="contact-box">
+            <div className="contact-box-dark">
               <div style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between', gap: 24 }}>
                 <div>
                   <h2 style={{ fontSize: 'clamp(2rem, 3.6vw, 2.9rem)', marginBottom: 14 }}>Have a project in mind?</h2>
-                  <p style={{ color: 'var(--ink-muted)', margin: 0 }}>
+                  <p style={{ color: 'var(--dark-muted)', margin: 0 }}>
                     Let&apos;s collaborate to turn your complex requirements into simple, scalable, and user-friendly
                     digital products.
                   </p>
@@ -791,9 +791,9 @@ export function App() {
                       gap: 10,
                       width: 'fit-content',
                       padding: '10px 16px',
-                      border: '1px solid var(--bone-border)',
-                      background: 'var(--bone)',
-                      color: 'var(--ink)',
+                      border: '1px solid var(--dark-border)',
+                      background: 'var(--ink)',
+                      color: 'var(--bone)',
                       fontSize: '0.9rem',
                     }}
                   >
@@ -811,9 +811,9 @@ export function App() {
                       gap: 10,
                       width: 'fit-content',
                       padding: '10px 16px',
-                      border: '1px solid var(--bone-border)',
-                      background: 'var(--bone)',
-                      color: 'var(--ink)',
+                      border: '1px solid var(--dark-border)',
+                      background: 'var(--ink)',
+                      color: 'var(--bone)',
                       fontSize: '0.9rem',
                     }}
                   >
@@ -825,7 +825,7 @@ export function App() {
 
               <form onSubmit={handleFormSubmit} style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
                 <div>
-                  <div className="font-mono" style={{ fontSize: '0.74rem', color: 'var(--ink-muted)', marginBottom: 8 }}>
+                  <div className="font-mono" style={{ fontSize: '0.74rem', color: 'var(--dark-muted)', marginBottom: 8 }}>
                     TOPIC
                   </div>
                   <div className="filter-bar">
@@ -835,13 +835,13 @@ export function App() {
                         <button
                           key={topic}
                           type="button"
-                          className={`filter-pill ${isActive ? 'active' : ''}`}
+                          className={`filter-pill-dark ${isActive ? 'active' : ''}`}
                           onClick={() => setInquiryTopic(topic)}
                         >
                           {isActive && (
                             <motion.span
                               layoutId="topicFilterPill"
-                              className="filter-pill-bg"
+                              className="filter-pill-bg-light"
                               transition={{ type: 'spring', stiffness: 380, damping: 30 }}
                             />
                           )}
@@ -856,7 +856,7 @@ export function App() {
                   type="text"
                   required
                   placeholder="Name"
-                  className="input-field"
+                  className="input-field-dark"
                   value={formState.name}
                   onChange={(e) => setFormState((s) => ({ ...s, name: e.target.value }))}
                 />
@@ -864,14 +864,14 @@ export function App() {
                   type="email"
                   required
                   placeholder="Email"
-                  className="input-field"
+                  className="input-field-dark"
                   value={formState.email}
                   onChange={(e) => setFormState((s) => ({ ...s, email: e.target.value }))}
                 />
                 <textarea
                   rows={4}
                   placeholder="Message"
-                  className="input-field"
+                  className="input-field-dark"
                   value={formState.message}
                   onChange={(e) => setFormState((s) => ({ ...s, message: e.target.value }))}
                 />
@@ -880,8 +880,8 @@ export function App() {
                   <div
                     style={{
                       padding: '14px 18px',
-                      background: 'var(--bone)',
-                      border: '1px solid var(--ink)',
+                      background: 'var(--ink)',
+                      border: '1px solid var(--bone)',
                       fontSize: '0.92rem',
                       display: 'flex',
                       alignItems: 'center',
@@ -894,7 +894,7 @@ export function App() {
                     </span>
                   </div>
                 ) : (
-                  <button type="submit" className="manna-btn-dark" style={{ width: 'fit-content' }}>
+                  <button type="submit" className="manna-btn-light" style={{ width: 'fit-content' }}>
                     <span>Submit</span>
                     <span className="arrow-box">
                       <Send size={14} />
@@ -908,7 +908,7 @@ export function App() {
       </main>
       )}
 
-      <footer className="surface-ink" style={{ padding: '32px 0' }}>
+      <footer className="surface-bone" style={{ padding: '32px 0', borderTop: '1px solid var(--bone-border)' }}>
         <div
           className="container"
           style={{
@@ -918,7 +918,7 @@ export function App() {
             alignItems: 'center',
             gap: 16,
             fontSize: '0.86rem',
-            color: 'var(--dark-muted)',
+            color: 'var(--ink-muted)',
           }}
         >
           <span>© {CURRENT_YEAR} Created by Kamyabali. All rights reserved.</span>
